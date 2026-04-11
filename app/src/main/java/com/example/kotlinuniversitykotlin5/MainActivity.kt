@@ -66,7 +66,6 @@ fun PhotoGalleryScreen(viewModel: PhotoViewModel = viewModel()) {
     val context = LocalContext.current
     val photos by viewModel.photos.collectAsState()
     val snackbarHostState = remember { SnackbarHostState() }
-    val coroutineScope = rememberCoroutineScope()
 
     var pendingPhotoFile by remember { mutableStateOf<File?>(null) }
 
